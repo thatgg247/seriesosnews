@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SeriesOS News: business news for founders about capital, contracts, and the rules that move money.">
+<title>SeriesOS News</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+:root{--bg:#000;--card:#0e0e0c;--ink:#f4f4ef;--ink2:#c9c9c1;--ink3:#8c8c86;--line:#2a2a24;--lime:#BFF23D;--violet:#9B6BFF;--magenta:#E05CC8;--pink:#FF6FA8;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Space Grotesk",system-ui,sans-serif}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02}
+.bar{height:6px;background:linear-gradient(90deg,var(--lime),var(--violet),var(--magenta),var(--pink))}
+header{position:sticky;top:0;z-index:5;background:#000;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-family:Anton,sans-serif;font-size:30px;text-decoration:none;white-space:nowrap}.logo b{font-weight:400;color:var(--lime)}.logo span{color:var(--ink3);font-size:18px;margin-left:8px}
+.cta{background:var(--lime);color:#000;text-decoration:none;padding:9px 14px;font-weight:700;font-size:14px;white-space:nowrap}
+nav{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav button{font:inherit;cursor:pointer;background:none;color:var(--ink2);border:1px solid var(--line);padding:6px 12px;white-space:nowrap;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+nav button[aria-pressed=true]{background:var(--ink);color:#000;border-color:var(--ink)}
+.tag{display:inline-block;padding:3px 8px;color:#000;background:var(--c,var(--lime))}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;margin:22px 0;border:1px solid var(--line);background:var(--card);text-decoration:none}
+.hero .ph{position:relative;min-width:0;min-height:440px;overflow:hidden}.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:26px;display:flex;flex-direction:column;gap:12px;justify-content:center;min-width:0}
+.fig{font-size:clamp(54px,9vw,104px);color:var(--c,var(--lime))}
+.hero h1{font-size:clamp(26px,3.6vw,42px);margin:0}
+.dek{color:var(--ink2);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin:8px 0 40px}
+.card{background:var(--card);border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;min-width:0}
+.card .ph{aspect-ratio:16/10;overflow:hidden;background:#111}.card img{width:100%;height:100%;object-fit:cover}
+.card .nf{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:14px;background:var(--c,var(--lime));color:#000;text-align:center}
+.card .nf .disp{font-size:clamp(44px,7vw,64px)}
+.card .tx{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:22px;margin:0}.card .fig{font-size:34px}
+.card:hover,.hero:hover{border-color:var(--ink3)}
+h2.sec{font-size:26px;margin:34px 0 4px;padding-top:12px;border-top:4px solid var(--ink)}
+article{max-width:760px;margin:24px auto 60px}
+article .back{background:none;border:1px solid var(--line);color:var(--ink2);padding:6px 12px;cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase}
+article h1{font-size:clamp(32px,6vw,56px);margin:14px 0 10px}
+article .fig{font-size:clamp(64px,14vw,128px);margin-top:10px}
+article .ph{margin:18px 0 6px;aspect-ratio:16/10;overflow:hidden}article .ph img{width:100%;height:100%;object-fit:cover}
+article p{font-size:19px;margin:0 0 16px}
+.why{border-left:6px solid var(--c,var(--lime));background:var(--card);padding:14px 16px;margin:22px 0}
+.src{border-top:1px solid var(--line);padding-top:14px;color:var(--ink2);font-size:15px}.src a{color:var(--lime)}
+.box{background:var(--lime);color:#000;padding:20px;margin:26px 0}.box a{font-weight:700}
+footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--ink3);font-size:14px}
+.pre{background:var(--pink);color:#000;text-align:center;padding:6px;font-weight:700;font-size:13px}
+form{display:grid;gap:14px;margin:18px 0}label{display:grid;gap:6px;font-weight:500}
+input,textarea,select{font:inherit;background:#0e0e0c;color:var(--ink);border:1px solid var(--ink3);padding:11px;width:100%}textarea{min-height:130px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.chk input{width:auto;margin-top:5px}
+form button{font:inherit;font-weight:700;background:var(--lime);color:#000;border:0;padding:14px;cursor:pointer}
+.note{background:var(--card);border-left:6px solid var(--pink);padding:12px 14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero .ph{min-height:0;aspect-ratio:4/3}.logo span{display:none}}
+</style></head><body>
+<div class="bar"></div>
+<header><div class="wrap"><div class="top"><a class="logo" href="#top">SERIES<b>OS</b><span>NEWS</span></a><a class="cta" href="#submit">Submit your story</a></div><nav id="nav" aria-label="Sections"></nav></div></header>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap">
+<p class="disp" style="font-size:22px;color:var(--ink)">SERIES<span style="color:var(--lime)">OS</span> NEWS</p>
+<p>Business news for founders: capital, contracts, and the rules that move money. Every story names its sources. This is news, not legal, tax or financial advice.</p>
+<p>Images marked "AI-generated" are illustrations, not photos of the people or places in the story. Spot a mistake? <a href="https://seriesos.com/contact.html" target="_blank" rel="noopener">Tell us</a> and we will correct it.</p>
+</div></footer>
+<script>
+const COL={"Follow the Money":"#BFF23D","Million-Dollar Moves":"#BFF23D","Government Money Moves":"#9B6BFF","The Opportunity Report":"#BFF23D","Founder Spotlight":"#E05CC8","Women Who Build":"#FF6FA8","Business News":"#E05CC8","The Daily Business Brief":"#9B6BFF"};
+let S=[],sec="All";const app=document.getElementById("app"),nav=document.getElementById("nav");
+const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function pic(s,cls){const d=h("div",cls||"ph");if(s.img){const i=new Image();i.src="img/"+s.img;i.alt="";i.loading="lazy";i.style.objectPosition=s.pos||"50% 50%";d.append(i)}return d}
+function card(s){const a=h("a","card");a.href="#"+s.id;a.style.setProperty("--c",COL[s.sec]);
+  if(s.img)a.append(pic(s));else{const n=h("div","nf");n.append(h("div","disp",s.fig));a.append(n)}
+  const t=h("div","tx");const g=h("span","tag mono",s.sec);t.append(g);if(s.img)t.append(h("div","fig disp",s.fig));t.append(h("h3","disp",s.title),h("div","mono",s.date));a.append(t);return a}
+function home(){app.textContent="";const list=S.filter(s=>sec==="All"||s.sec===sec);if(!list.length)return;
+  if(sec==="All"){const s=list[0],a=h("a","hero");a.href="#"+s.id;a.style.setProperty("--c",COL[s.sec]);a.append(pic(s));const t=h("div","tx");t.append(h("span","tag mono",s.sec),h("div","fig disp",s.fig),h("h1","disp",s.title),h("p","dek",s.dek),h("div","mono",s.date));t.firstChild.style.alignSelf="flex-start";a.append(t);app.append(a);app.append(h("h2","sec disp","Latest"))}
+  else app.append(h("h2","sec disp",sec));
+  const g=h("div","grid");(sec==="All"?list.slice(1):list).forEach(s=>g.append(card(s)));app.append(g)}
+function story(s){app.textContent="";const a=h("article");a.style.setProperty("--c",COL[s.sec]);const b=h("button","back","← All stories");b.onclick=()=>{location.hash="top"};
+  a.append(b,h("div","fig disp",s.fig),h("span","tag mono",s.sec),h("h1","disp",s.title),h("p","dek",s.dek),h("div","mono",s.date));
+  if(s.img){a.append(pic(s));a.append(h("div","mono",s.credit||""))}
+  const sp=h("div");sp.style.height="18px";a.append(sp);s.body.forEach(p=>a.append(h("p","",p)));
+  const w=h("div","why");w.append(h("div","mono","Why it matters"),h("p","",s.why));w.lastChild.style.margin="6px 0 0";a.append(w);
+  const c=h("div","box");c.append(h("div","disp","Want help getting your business ready?"));c.firstChild.style.fontSize="26px";const l=h("a","","Book a one-on-one call with Tyara Barnes");l.href="https://seriesos.com/call/";l.target="_blank";l.rel="noopener";c.append(l);a.append(c);
+  const r=h("div","src");r.append(h("div","mono","Sources"));s.src.forEach(x=>{const p=h("p"),k=h("a","",x[0]);k.href=x[1];k.target="_blank";k.rel="noopener";p.append(k);p.style.margin="6px 0";r.append(p)});a.append(r);app.append(a);window.scrollTo(0,0)}
+function submit(){app.textContent="";const a=h("article");const b=h("button","back","← All stories");b.onclick=()=>{location.hash="top"};
+  a.append(b,h("h1","disp","Submit your story"),h("p","dek","Raised money? Won a contract? Hit a big number? Tell us. If it checks out, we may feature you on SeriesOS News and our social pages."));
+  const f=h("form");const fld=(l,el,ph,req)=>{const w=h("label","",l);const e=document.createElement(el==="textarea"?"textarea":"input");if(el!=="textarea")e.type=el;if(ph)e.placeholder=ph;if(req)e.required=true;w.append(e);f.append(w);return e};
+  fld("Your name","text","",1);fld("Business name","text","",1);fld("Email","email","",1);fld("Phone","tel","");fld("Instagram or LinkedIn","text","@yourhandle");
+  const w=h("label","","What is your story about?");const sl=document.createElement("select");["I raised money","I won a contract","I won a grant","I sold or bought a business","I hit a growth milestone","Something else"].forEach(o=>sl.append(h("option","",o)));w.append(sl);f.append(w);
+  fld("The number","text","Example: $250,000 contract with the City of Atlanta");fld("Tell us what happened","textarea","Keep it short. What happened, when, and what you did to get there.",1);fld("Proof we can check","text","A link to an announcement, award notice or news story");fld("A photo of you","file");
+  const mk=t=>{const c=h("label","chk");const i=document.createElement("input");i.type="checkbox";i.required=true;c.append(i,h("span","",t));f.append(c)};
+  mk("I own this photo or have the right to share it, and SeriesOS may post it with my story.");mk("What I wrote is true. SeriesOS may check it and may contact me.");
+  const sb=h("button","","Send my story");sb.type="submit";f.append(sb);const n=h("p","note","");n.hidden=true;f.append(n);
+  f.addEventListener("submit",e=>{e.preventDefault();n.hidden=false;n.textContent=""});
+  a.append(h("p","note","Story submissions are opening soon. Check back here."),h("p","mono","We do not charge to feature a story. Not every story is published."));app.append(a);window.scrollTo(0,0)}
+function route(){const id=location.hash.slice(1),s=S.find(x=>x.id===id);if(id==="submit")submit();else if(s)story(s);else home()}
+fetch("stories.json").then(r=>r.json()).then(d=>{S=d;["All",...new Set(d.map(s=>s.sec))].forEach(n=>{const b=h("button","",n);b.setAttribute("aria-pressed",n===sec);b.onclick=()=>{sec=n;[...nav.children].forEach(o=>o.setAttribute("aria-pressed",o===b));if(location.hash.slice(1)&&location.hash!=="#top")location.hash="top";else home()};nav.append(b)});route()}).catch(()=>{app.textContent="Could not load stories."});
+addEventListener("hashchange",route);
+</script></body></html>
